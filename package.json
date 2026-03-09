@@ -1,0 +1,19 @@
+{
+  "name": "com.herbou.player-prefs-extra",
+  "displayName": "Player Prefs Extra",
+  "version": "1.0.1",
+  "description": "Unity PlayerPrefsExtra gives you the ability to save more complexe data types such as : Vectors, Bool, Colors, Lists, ... and it uses the Unity's PlayerPrefs behind the scene.",
+  "homepage": "https://github.com/herbou/UnityPlayerPrefsExtra",
+    "author": {
+    "name": "herbou",
+    "url": "https://github.com/herbou"
+  },
+  "license": "https://github.com/herbou/UnityPlayerPrefsExtra/blob/master/LICENCE",
+    "samples": [
+    {
+      "displayName": "Usage Examples",
+      "description": "Contains scene with few MonoBehaviour demo scripts",
+      "path": "Samples~/Samples"
+    }
+  ]
+}
